@@ -1,141 +1,72 @@
-=== Astra ===
-Contributors: brainstormforce
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: custom-menu, custom-logo, entertainment, featured-images, full-width-template, one-column, two-columns, left-sidebar, e-commerce, right-sidebar, custom-colors, editor-style, featured-images, full-width-template, microformats, post-formats, rtl-language-support, theme-options, threaded-comments, translation-ready, blog
-Tested up to: 6.9
-Requires PHP: 5.3
-Stable tag: 4.11.18
+# Astra WordPress Theme – Custom Demo
 
-Astra is fast, fully customizable & beautiful WordPress theme suitable for blog, personal portfolio, business website and WooCommerce storefront.
+## Description
+This is my custom WordPress project using the **Astra theme**. I set up and customized the theme using **LocalWP** and hosted it on **InfinityFree**.  
 
-== Description ==
+Astra is a **fast, lightweight, and fully customizable WordPress theme** suitable for blogs, personal portfolios, business websites, and WooCommerce storefronts. It is SEO-optimized, responsive, and compatible with major page builders like Elementor, Beaver Builder, and Spectra.  
 
-Astra is fast, fully customizable & beautiful WordPress theme suitable for blog, personal portfolio, business website and WooCommerce storefront. It is very lightweight (less than 50KB on frontend) and offers unparalleled speed. Built with SEO in mind, Astra comes with Schema.org code integrated and is Native AMP ready so search engines will love your site.
+This project demonstrates a working live WordPress website built using the Astra theme, ready for customization and deployment.
 
-It offers special features and templates so it works perfectly with all page builders like Elementor, Beaver Builder, Visual Composer, SiteOrigin, Divi, etc. Some of the other features: # WooCommerce Ready # Responsive # RTL & Translation Ready # Extendible with premium addons # Regularly updated # Designed, Developed, Maintained & Supported by Brainstorm Force.
+---
 
-Looking for a perfect base theme? Look no further. Astra is fast, fully customizable and WooCommerce ready theme that you can use for building any kind of website!
+## Features
+- Lightning-fast and lightweight (<50KB frontend)
+- Fully responsive & mobile-first
+- SEO-friendly (Schema.org, AMP ready)
+- WooCommerce ready
+- Compatible with all popular page builders
+- RTL & translation ready
+- Extensive customization via WordPress Customizer
+- Supports starter templates and child themes
 
-The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads and the only theme in the world with 6,000+ five-star reviews! 
+---
 
-It’s ideal for professional web designers, solopreneurs, small businesses, eCommerce, membership sites and any type of website.
+## Tech Stack
+- WordPress 6.9+
+- PHP 5.3+
+- MySQL
+- HTML, CSS, JavaScript
+- Page Builder: Elementor / Spectra / Beaver Builder
 
-It offers special features and templates so it works perfectly with all page builders like Spectra, Elementor, Beaver Builder, etc.
+---
 
-Fast performance, clean code, mobile-first design and schema markup are all built-in, making the theme exceptionally SEO-friendly.
+## Installation
+1. Download or clone this repository.
+2. Copy the `astra` folder to `wp-content/themes/`.
+3. Log in to WordPress Admin → **Appearance → Themes → Activate**.
+4. Optional: Import demo content via **Tools → Import → WordPress**.
 
-It’s fully compatible with WooCommerce, SureCart and other eCommerce plugins and comes with lots of store-friendly features and templates.
+### Child Theme (Optional)
+- Use the official child theme from [GitHub](https://github.com/brainstormforce/astra-child/releases/latest/)  
+- Or create your own child theme following WordPress guidelines.
 
-Astra also provides expert support for free users. A dedicated team of fully trained WordPress experts are on hand to help with every aspect of the theme.
+---
 
-<a href="https://zipwp.org/themes/astra/" target="_blank">Try the live demo of Astra</a>
+Open Live Link:
+https://funny-ramp.localsite.io
 
-== Installation ==
+If prompted, enter the information below.
 
-= From within WordPress =
-1. Visit "Appearance > Themes > Add New"
-2. Search for "Astra"
-3. Install and activate
+Username: ladybug
 
-== License ==
+Password: inconclusive
 
-Astra WordPress Theme, Copyright 2020 WPAstra.
-Astra is distributed under the terms of the GNU GPL.
+---
 
-Astra is based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc.
-Underscores is distributed under the terms of the GNU GPL v2 or later.
+## License
+Astra WordPress Theme is distributed under **GNU GPL v2 or later**.  
+Official Astra theme: [https://zipwp.org/themes/astra/](https://zipwp.org/themes/astra/)
 
-== Features ==
+---
 
-= Appearance > Widgets =
-Astra has up to 4 widget area. 1 in your header, 1 for each sidebar and up to 2 in your footer.
+## Credits & Third-Party Resources
+- Astra Theme: [Brainstorm Force](https://wpastra.com/)  
+- Google Fonts: [Poppins](https://fonts.google.com/specimen/Poppins)  
+- Icons & illustrations under MIT or CC0 license  
+- JavaScript & libraries included are properly credited in theme
 
-= Appearance > Customize =
-	- Site Identity: Hide your site title or tagline, and upload your own header.
-	- Layout: Change things like your container width, header layout, Header width, Custom menu item , sidebar layout and much more.
-	- Set footer layout there is a two footer layout layout 1 and layout 2. layout 1 is stack style and layout 2 is inline.
-	- Blog: Show the full post or excerpt, also show and hide blog post meta & adjust blog post width to default or custom.
-	- Single post:Set single post meta and adjust width to custom or default.
-	- Colors & background: Choose your default background color, body color, theme color and link color.
-	- Typography: Choose your default body font & set default font size to H1 to H6 tags, Site title, tagline & blog post title on archive page and single page.
+---
 
-= ASTRA Child Theme =
-
-There are multiple ways you can use a child theme with the Astra Theme, Use any one method mentoned below to create a child theme or use a child theme we have created.
-
-1. Download the child theme from Github - https://github.com/brainstormforce/astra-child/releases/latest/
-2. More information on creating child theme. - https://developer.wordpress.org/themes/advanced-topics/child-themes/
-
-
-= Screenshot & WP-Preview Starter Content Licenses =
-
-Screenshot image is a collage of actual sites created using the Astra WordPress Theme.
-
-Icons used are all licensed under Massachusetts Institute of Technology ( MIT ) License ( https://heroicons.com )
-
-Illustrations used are all licensed under Creative Commons ( CC0 ) License ( https://gumroad.com/l/humaaans )
-https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/standing-24.png
-https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/sitting-2.png
-
-Hand-drawn illustrations used are created by Brainstorm Force and released under Creative Commons ( CC0 ) License.
-https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/girl-with-image-container.png
-https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/boy-with-code-container.png
-https://websitedemos.net/web-design-agency-08/wp-content/uploads/sites/796/2021/05/web-browser.png
-
-Images used in the WordPress preview starter content are all licensed under Creative Commons ( CC0 ) License ( https://pxhere.com )
-
-The same site as screenshot can be imported from here https://websitedemos.net/web-design-agency-08/.
-
-For more information, refer to this document on how to create a page like in the screenshot - https://wpastra.com/docs/replicating-the-screenshot/.
-
-
-= Normalizing styles =
-
-Normalizing styles have been helped along thanks to the fine work of.
-Nicolas Gallagher and Jonathan Neal https://necolas.github.com/normalize.css/
-
-= Flexibility JS =
-
-Flexibility is a JavaScript polyfill for Flexbox By Jonathan Neal, 10up. (https://github.com/jonathantneal/flexibility)
-Licensed under MIT ( https://github.com/jonathantneal/flexibility/blob/master/LICENSE.md )
-
-= IcoMoon-Free =
-
-Astra icon font is based on IcoMoon-Free vector icon by Keyamoon.
-IcoMoon-Free vector icon destributed under trems of CC BY 4.0 or GPL. (https://creativecommons.org/licenses/by/4.0/ or https://www.gnu.org/licenses/gpl.html)
-Source: http://keyamoon.com/
-
-= Breadcrumb Trail =
-
-Astra default breadcrumb is based on Breadcrumb Trail by Justin Tadlock. (https://github.com/justintadlock/breadcrumb-trail)
-Breadcrumb Trail is distributed under the terms of the GNU GPL v2 or later.
-
-Underscores
-https://underscores.me/, (C) 2012-2020 Automattic, Inc., [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html)
-
-= Webfonts Loader =
-
-Astra local fonts feature is based on Webfonts Loader by WordPress Themes Team (WPTT). (https://github.com/WPTT/webfont-loader)
-Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE )
-
-= WP Background Processing =
-
-Astra uses a modified version of WP Background Processing library for handling background tasks efficiently.
-Original library by Delicious Brains (https://github.com/deliciousbrains/wp-background-processing)
-Licensed under GNU GPL v2.0 or later.
-
-= Privacy Policy =
-
-Astra uses a YouTube video embedded in the Astra dashboard to provide helpful information and tutorials.
-Please note that YouTube may collect user data as outlined in their Privacy Policy (https://policies.google.com/privacy).
-No personal data is collected or stored by the Astra theme itself through this video embed.
-For more details on YouTube’s data collection, please refer to their Terms of Service (https://www.youtube.com/t/terms) and Privacy Policy (https://policies.google.com/privacy).
-
-== Frequently Asked Questions ==
-
-= How can I report a security bug? =
-
-We take plugin security extremely seriously. If you discover a security vulnerability, please report it in a safe and responsible manner.
-
-You can report the issue through our [Bug Bounty Program](https://brainstormforce.com/bug-bounty-program/).
+## Frequently Asked Questions
+**Q:** How can I report a security bug?  
+**A:** Report security issues responsibly via the [Bug Bounty Program](https://brainstormforce.com/bug-bounty-program/).
